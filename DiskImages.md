@@ -44,3 +44,8 @@ singledispatch==3.4.0.3
 six==1.10.0
 tornado==4.5.2
 Werkzeug==0.11.15
+
+
+# changes since the above
+
+sudo pip install sqlalchemy
