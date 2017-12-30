@@ -1,3 +1,6 @@
+https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card
+
+
 # pirow201712301017.dmg
 
 Pandas and Numpy took a very long time to compile...
