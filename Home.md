@@ -1,7 +1,25 @@
 started with light
-installed flask
-bokeh
-postgres
+
+http://raspberry.io/wiki/how-to-get-python-on-your-raspberrypi/
+
+installed python-dev
+sudo apt-get install python-dev
+
+https://www.raspberrypi.org/documentation/linux/software/python.md
+
+installed pip3
+sudo apt-get install python3-pip
+
+installed pip
+sudo apt-get install python-pip
+
+sudo apt-get install libudev-dev libusb-dev python
+
+sudo pip install flask
+sudo pip install bokeh
+
+
+sudo pip install postgres
 
 nb when creating postgres user - agree that pi should be a super user
 
