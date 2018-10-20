@@ -54,4 +54,6 @@ sudo pip install pyusb
 
 sudo pip install psycopg2
 
-sudo pip install pandas
+sudo pip install pandas ### this did not work
+
+trying : sudo apt-get install python-pandas
