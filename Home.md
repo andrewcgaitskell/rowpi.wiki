@@ -42,3 +42,9 @@ sudo apt-get install libglib2.0-dev
 
 sudo pip install bluepy
 
+getting uuid etc
+
+Mac 00:22:D0:2A:7F:99
+
+Heart Rate 0x180D
+
