@@ -1,7 +1,8 @@
-started with light
+started with full raspian install - will used as a web browser too
 
 http://raspberry.io/wiki/how-to-get-python-on-your-raspberrypi/
 
+most of the following were already installed
 installed python-dev
 
 sudo apt-get install python-dev
