@@ -34,3 +34,11 @@ checked git is installed
 
 https://bokeh.pydata.org/en/latest/docs/reference/models/glyphs/multi_line.html
 
+installing bluepy
+
+https://github.com/IanHarvey/bluepy
+
+sudo apt-get install libglib2.0-dev
+
+sudo pip install bluepy
+
