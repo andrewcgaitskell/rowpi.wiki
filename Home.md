@@ -56,4 +56,13 @@ sudo pip install psycopg2
 
 sudo pip install pandas ### this did not work
 
-trying : sudo apt-get install python-pandas
+worked : sudo apt-get install python-pandas
+
+1. Edit the PostgreSQL config file /etc/postgresql/9.6/main/postgresql.conf to uncomment the listen_addresses line and change its value from localhost to *. Save and exit.
+
+2. Edit the pg_hba config file /etc/postgresql/9.6/main/pg_hba.conf to change 127.0.0.1/32 to 0.0.0.0/0 for IPv4 and ::1/128 to ::/0 for IPv6. Save and exit.
+
+3. Restart the PostgreSQL service: sudo service postgresql restart.
+
+ifconfig to find ip address
+
