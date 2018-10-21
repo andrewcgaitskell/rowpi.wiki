@@ -66,3 +66,7 @@ worked : sudo apt-get install python-pandas
 
 ifconfig to find ip address
 
+sudo apt-get install python-plotly
+
+
+
