@@ -73,3 +73,7 @@ sudo apt-get install python-plotly
 
 updated and upgraded on 24 August 2019 at 10:23
 
+sudo apt-get install apache2 -y
+
+
+
